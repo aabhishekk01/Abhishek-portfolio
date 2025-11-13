@@ -1,0 +1,82 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: rgba(6, 6, 83, 0.751);
+    color: white;
+    font-family: poopins, sans-serif;
+}
+nav{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: rgba(134, 131, 131, 0.5);
+    padding: 20px;
+    height: 40px;
+}
+.left a{
+    text-decoration: none;
+    color: white;
+    font-size: 2rem;
+}
+.left a:hover{
+    color: violet;
+    font-size:2rem;
+}
+nav ul{
+    display: flex;
+    list-style: none;
+    justify-content: center;
+}
+nav ul li a{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+    margin: 0 23px;
+}
+nav ul li a:hover{
+    color: violet;
+    font-size:1.2rem;
+}
+.left{
+    font-size: 2rem;
+}
+.left-section span{
+    color: violet;
+}
+.first-section{
+    display: flex;
+    justify-content: space-around;
+    margin: 80px ;
+    align-items: center;
+}
+.first-section > div{
+    width: 30%;
+}
+.left-section{
+    font-size: 3rem;
+
+}
+.right-section img{
+    width: 100%;
+}
+#element{
+    color: violet;
+    font-size: 3rem;
+    font-weight: bold;
+}
+.second-section{
+    max-width: 80vw;
+     margin: auto;
+}
+.text-gray{
+    color: gray;
+}
+main hr{
+    border: 0;
+    background-color: rgba(6, 6, 83, 0.751);
+    height: 1px;
+    margin: 50px;
+}
